@@ -26,6 +26,15 @@ An advanced, highly interactive, and visually stunning Single-Page Application (
   - **Glassmorphism UI**: Modern "frosted glass" design system with GSAP animations.
 - **Tech Stack**: Vanilla HTML/CSS/JS, Three.js, GSAP (GreenSock), Web Audio API.
 
+### [MyPortfolioPage-2026-2](./MyPortfolioPage-2026-2)
+The portfolio version deployed to `serhatkumas.github.io`, featuring refined SPA routing and rich interactive experiences.
+- **Key Features**:
+  - **Interactive 3D Hero Section**: 3D Apple-style MacBook rendered in-browser with Three.js.
+  - **Vanilla SPA Architecture**: Custom client-side router (`router.js`) managing seamless transitions.
+  - **Interactive Labs**: 3D Lab model viewer, HTML5 Canvas Game Lab (Basketball, Table Tennis, Space Invaders), and Web Audio API Music Lab synthesizer.
+  - **Glassmorphism UI & Custom Cursor**: Modern frosted-glass aesthetic paired with GSAP animations and responsive layouts.
+- **Tech Stack**: Vanilla HTML5, CSS3, JavaScript (ES6+), Three.js, GSAP, Web Audio API.
+
 ### [MyPortfolioPageForUniversityClub-2022](./MyPortfolioPageForUniversityClub-2022)
 An educational template created for the İYTE İnovasyon Topluluğu students to learn web development.
 - **Tech Stack**: HTML, CSS, Bootstrap 5.
@@ -34,10 +43,13 @@ An educational template created for the İYTE İnovasyon Topluluğu students to 
 
 ## 🚀 Getting Started
 
-Most of these projects can be viewed by simply opening the `index.html` files in a browser. However, for the **2026 Version**, a local development server is required due to the use of ES6 Modules and Three.js assets.
+Most of these projects can be viewed by simply opening the `index.html` files in a browser. However, for the **2026 Versions** (`MyPortfolioPage-2026` and `MyPortfolioPage-2026-2`), a local development server is required due to the use of ES6 Modules and Three.js assets.
 
-### Running the 2026 Version
-1. Navigate to the `MyPortfolioPage-2026` directory.
+### Running the 2026 Versions
+1. Navigate to either `MyPortfolioPage-2026` or `MyPortfolioPage-2026-2`:
+   ```bash
+   cd MyPortfolioPage-2026-2
+   ```
 2. Run a local server:
    ```bash
    # Using Python
